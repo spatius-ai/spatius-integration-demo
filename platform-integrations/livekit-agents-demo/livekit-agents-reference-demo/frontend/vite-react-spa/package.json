@@ -20,7 +20,7 @@
     "ai": "^6.0.116",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "livekit-client": "^2.22.0",
+    "livekit-client": "^2.26.3",
     "lucide-react": "^0.577.0",
     "motion": "^12.35.2",
     "radix-ui": "^1.4.3",
@@ -48,6 +48,6 @@
     "vite": "^8.2.0"
   },
   "overrides": {
-    "livekit-client": "^2.22.0"
+    "livekit-client": "^2.26.3"
   }
 }
